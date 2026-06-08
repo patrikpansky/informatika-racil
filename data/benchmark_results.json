@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "row_count": 1,
+    "ops": 1,
+    "seed": 42,
+    "find_mode": "same indexed id repeated 1 times",
+    "insert_mode": "one batch insert per database",
+    "delete_mode": "delete 1 fixed ids from the seeded dataset",
+    "sql_mode": "postgres",
+    "sql_dsn": "postgresql://user:pass@host:5432/dbname",
+    "mongodb_uri": "mongodb://localhost:27017",
+    "mongodb_database": "benchmark_db",
+    "mongodb_collection": "records",
+    "mongodb_backend": "mongodb",
+    "indexed_lookup": true,
+    "real_mongodb_required": false
+  },
+  "find": {
+    "sql_ms": 0.627,
+    "mongodb_ms": 1.166,
+    "difference_ms": 0.54,
+    "faster": "sql",
+    "slower": "mongodb"
+  },
+  "insert": {
+    "sql_ms": 4.268,
+    "mongodb_ms": 0.856,
+    "difference_ms": 3.412,
+    "faster": "mongodb",
+    "slower": "sql"
+  },
+  "delete": {
+    "sql_ms": 4.303,
+    "mongodb_ms": 1.103,
+    "difference_ms": 3.2,
+    "faster": "mongodb",
+    "slower": "sql"
+  }
+}

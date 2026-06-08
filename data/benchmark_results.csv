@@ -1,0 +1,4 @@
+benchmark,sql_ms,mongodb_ms,difference_ms,faster
+find,0.627,1.166,0.54,sql
+insert,4.268,0.856,3.412,mongodb
+delete,4.303,1.103,3.2,mongodb
